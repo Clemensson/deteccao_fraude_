@@ -1,14 +1,5 @@
 # Detecção de Fraude em Transações de Cartão de Crédito
 
-Projeto do desafio **Detecção de Anomalias em Transações em Python**, da trilha *Santander – Dados com Python e IA* (DIO).
-
-📓 Notebook: [`deteccao_fraude.ipynb`](deteccao_fraude.ipynb). Roda do início ao fim no Google Colab, com as saídas salvas.
-
-Base de dados (lida direto pelo link; não está no repositório porque passa de 100 MB):
-`https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv`
-
----
-
 ## 1. O problema e por que o desbalanceamento muda a avaliação
 
 A base tem **284.807 transações**, das quais só **492 (0,17%) são fraude**.
