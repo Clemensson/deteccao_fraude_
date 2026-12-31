@@ -66,10 +66,3 @@ No exemplo de fraude detalhado (gráfico waterfall), a transação recebeu proba
 | SMOTE | 0,872 | 0,062 | 0,116 | 0,706 |
 
 As duas reamostragens aumentam o recall de 0,62 para cerca de 0,87, mas a precisão despenca para cerca de 0,06. É o mesmo efeito do `class_weight='balanced'` no grid. O SMOTE mantém a PR-AUC; o undersampling a derruba (0,55), porque descarta quase todas as transações normais. Para esta base, **dar peso à classe no Random Forest e ajustar o limiar funcionou melhor que reamostrar**.
-
-## Como rodar
-
-1. Abra o notebook no [Google Colab](https://colab.research.google.com/) (Arquivo → Fazer upload de notebook).
-2. Ambiente de execução → Executar tudo. A primeira célula instala `shap` e `imbalanced-learn`.
-
-Bibliotecas: pandas, NumPy, matplotlib, seaborn, scikit-learn, XGBoost, SHAP, imbalanced-learn.
